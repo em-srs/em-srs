@@ -80,12 +80,13 @@ Beyond code, I shoot portrait, object, scenery & moonshot photography.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=em-srs&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=em-srs&theme=dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=em-srs&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Sunny's GitHub stats and rank" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=em-srs&layout=compact&theme=dark&hide_border=true" />
+  <a href="https://github.com/em-srs#contributions">
+    <img src="https://gitshine.com/card/em-srs?theme=dark" alt="Sunny's GitHub contribution heatmap for the last 12 months, streaks, and top languages" />
+  </a>
 </p>
 
 ---
