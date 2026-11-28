@@ -85,7 +85,7 @@ Beyond code, I shoot portrait, object, scenery & moonshot photography.
 
 <p align="center">
   <a href="https://github.com/em-srs#contributions">
-    <img src="https://gitshine.com/card/em-srs?theme=dark" alt="Sunny's GitHub contribution heatmap for the last 12 months, streaks, and top languages" />
+    <img src="assets/contributions.svg" alt="Sunny's contributions this calendar year, contribution heatmap for the last 12 months, streaks, and top languages" />
   </a>
 </p>
 
